@@ -6,9 +6,6 @@
 <img width="1072" height="862" alt="image" src="https://github.com/user-attachments/assets/e2324d48-c1e4-4c57-97d3-b332f1712f40" />
 <img width="1456" height="290" alt="image" src="https://github.com/user-attachments/assets/3c77af1b-853a-49d2-af2b-3ff39749dc15" />
 
-
-
-
 ---
 
 ## 🚀 Features  
@@ -55,5 +52,4 @@ streamlit run app.py
 
 4- Take the quiz and view your score & Bloom level analytics.
 
-git clone https://github.com/YOUR_USERNAME/Bloom-RAG-Tutor.git
-cd Bloom-RAG-Tutor
+
